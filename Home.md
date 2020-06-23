@@ -1,0 +1,1 @@
+## Visit [Github Pages](https://wenox.github.io/platformer-2d/html/modules.html) for full documentation
